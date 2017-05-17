@@ -21,9 +21,13 @@ let rule;
 
 console.log(hyvalidate(variable,rule));
 ```
-
+If there are Errors, the output would be something like this
 ```bash
-["This Variable is expected to be an Email","This Varible's length should be lower than 10"]
+["This Variable is expected to be an Email",
+"This Varible's length should be lower than 10"]
 ```
-
+If there are no errors, Validate will return null
+```bash
+null
+```
 > See more about the Rule factory in the Rules Documentation
